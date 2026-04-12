@@ -1,0 +1,22 @@
+{
+  "name": "space",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "test:e2e": "playwright test",
+    "capture:browser": "playwright test tests/render.spec.ts --headed --workers=1"
+  },
+  "dependencies": {
+    "three": "^0.176.0"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.54.0",
+    "@types/three": "^0.176.0",
+    "typescript": "^5.7.0",
+    "vite": "^6.0.0"
+  }
+}
